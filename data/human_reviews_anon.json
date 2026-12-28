@@ -1,0 +1,41 @@
+[
+  {
+    "id": "reader_1",
+    "role": "reader",
+    "tags": ["contrast", "ending_curiosity"],
+    "comment": "Wonderful contrast between the two parts, and sad that those plain white walls are closing around her. Could there be a Part 3 where she escapes those walls?"
+  },
+  {
+    "id": "reader_2",
+    "role": "reader",
+    "tags": ["contrast", "character_agency"],
+    "comment": "This story is a study in contrast, what we want and what we're suppose to want. What resonated for me, and a well conceived bridge between part 1 and part 2, was the narrator wanting to invent her bedmate into who she wanted him to be."
+  },
+  {
+    "id": "reader_3",
+    "role": "reader",
+    "tags": ["craft", "contrast"],
+    "comment": "What beautiful writing. I rode with the fullness of part 1 and the emptiness of part 2."
+  },
+  {
+    "id": "reader_4",
+    "role": "reader",
+    "tags": ["themes", "agency"],
+    "comment": "You made me feel something here. About the path not taken. But maybe the one taken, by choice or coercion, can still be amazing in the end. Lots of thoughts from a short piece!"
+  },
+  {
+    "id": "editor_1",
+    "role": "editor",
+    "plot_misread": false,
+    "tags": ["craft", "pacing", "themes", "motifs"],
+    "summary_note": "Confirmed plot summary matches the story's framing (waking after wedding night and remembering a one-night stand).",
+    "feedback": "Praises lyrical imagery and Part 1/Part 2 split; suggests expanding internal monologue between saying yes and wedding morning, adding themes (bitterness, survival, cultural expectations, career, sexism, loneliness), and adding motifs (childhood/dorm/sleepover rooms)."
+  },
+  {
+    "id": "editor_2",
+    "role": "editor",
+    "decision": "reject_with_encouragement",
+    "tags": ["contrast", "character_agency", "structure"],
+    "feedback": "Found contrast striking; asked for deeper MC mindset/motivations and suggested testing a more organically merged structure rather than two stark parts."
+  }
+]
