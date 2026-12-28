@@ -1,0 +1,8 @@
+strangers-bedroom-nlp-reception/
+├── data/
+│   ├── story_parts.json
+│   └── human_reviews_anon.json
+├── notebooks/
+│   └── nlp_vs_human_reception.ipynb
+├── README.md
+└── requirements.txt
